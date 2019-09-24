@@ -4,7 +4,7 @@ This is the Run Book for YINR
 # Table of Contents
 
 1. Pay roll https://github.com/elijstein/Test/wiki/Run-Book-for-YINR
-[[Wiki Page Name]]
+[[Pay Roll]]
 
 2. Book Keeping
 
